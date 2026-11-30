@@ -1,0 +1,28 @@
+# Dataset: download it with `python -m src.download_data`; do not commit it
+data/raw/*.csv
+data/processed/
+
+# Generated model artifacts (re-create with the training script)
+models/*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated predictions containing customer IDs
+reports/customer_risk_predictions.csv
